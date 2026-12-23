@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: twiggy-genie
+    runtime: python
+    buildCommand: "true"
+    startCommand: python3 app.py
+    envVars:
+      - key: ORDER_STEP_SECONDS
+        value: "20"
